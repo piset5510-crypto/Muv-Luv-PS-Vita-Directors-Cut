@@ -1,0 +1,18 @@
+# Game data and anything derived from it must never be committed.
+input/
+out/
+build/
+*.rio
+*.rio.*
+*.ruo1
+*.drcruo1
+*.UUC
+*.png
+*.bin
+*.exe
+*.dll
+*.log
+# local environment
+.venv/
+__pycache__/
+.DS_Store
